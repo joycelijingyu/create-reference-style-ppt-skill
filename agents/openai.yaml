@@ -1,0 +1,14 @@
+interface:
+  display_name: "\u53C2\u8003\u56FE\u98CE\u683C PPT"
+  short_description: "\u4F9D\u636E\u53C2\u8003\u56FE\u4E0E\u73B0\u6709\u6587\u6848\
+    \u751F\u6210\u591A\u9875\u9884\u89C8\u3001\u53EF\u7F16\u8F91PPT\u53CA\u89C6\u89C9\
+    \u53D8\u4F53"
+  default_prompt: Use $create-reference-style-ppt to turn my slide copy and visual
+    references into multi-page previews and a polished editable PPT.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
